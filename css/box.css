@@ -4,7 +4,7 @@
 
 body {
     margin: 0;
-    font-family: "Poppins", serif;
+    font-family: "Poppin", serif;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -16,11 +16,13 @@ h1, h2, h3, p {
 
 .main {
     width: 720px;
+    max-width: 100%;
 }
 
 .main .header {
     margin-top:60px;
     width: 660px;
+    max-width: 100%;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -80,4 +82,33 @@ h1, h2, h3, p {
     font-weight: 500;
     margin-top: 30px;
     color: #4D5562;
+}
+
+@media (max-width: 480px) {
+    .main {
+        width: 100%;
+        padding-left: 40px;
+    }
+
+    .main .header {
+        margin-top:20px;
+    }
+
+    .main .header .img-box {
+        margin-top: 10px;
+    }
+
+    .main .card {
+        margin-top: 10px;
+        flex-direction: column;
+    }
+
+    .main .card .content-box {
+        margin-left: 0;
+        flex: none
+    }
+
+    .main .card .content-box .date-box {
+        margin-top: 10px;
+    }
 }
